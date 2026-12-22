@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T21:06:37Z",
+  "updated_at": "2026-12-22T02:31:50Z",
   "BTC": {
-    "price": 46607,
-    "change_24h": -0.8
+    "price": 45298,
+    "change_24h": -1.5
   },
   "ETH": {
-    "price": 1546.61,
-    "change_24h": -0.2
+    "price": 1494.0,
+    "change_24h": -1.24
   },
   "CRCL": {
-    "price": 45.58,
-    "change_24h": 1.6
+    "price": 46.18,
+    "change_24h": 1.32
   }
 }
