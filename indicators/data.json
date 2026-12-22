@@ -1,105 +1,105 @@
 {
-  "updated_at": "2026-12-21T20:53:49Z",
+  "updated_at": "2026-12-22T05:55:24Z",
   "indicators": {
     "ahr999": {
       "value": 0.15,
       "display": "0.15 (低于阈值)",
       "triggered": true,
       "level": "行动",
-      "btc_price": 44605.57,
-      "updated_at": "2026-12-21T20:53:44Z"
+      "btc_price": 44753.51,
+      "updated_at": "2026-12-22T05:55:17Z"
     },
     "nupl": {
-      "value": -0.111,
-      "display": "NUPL -0.111",
+      "value": -0.144,
+      "display": "NUPL -0.144",
       "triggered": true,
       "level": "行动",
-      "updated_at": "2026-12-21T20:53:45Z"
+      "updated_at": "2026-12-22T05:55:18Z"
     },
     "mvrv-zscore": {
-      "value": -0.16,
-      "display": "Z-Score -0.16",
+      "value": -0.21,
+      "display": "Z-Score -0.21",
       "triggered": true,
       "level": "行动",
-      "updated_at": "2026-12-21T20:53:45Z"
+      "updated_at": "2026-12-22T05:55:19Z"
     },
     "puell-multiple": {
-      "value": 0.65,
-      "display": "Puell 0.65",
+      "value": 0.59,
+      "display": "Puell 0.59",
       "triggered": false,
       "level": "关注",
-      "updated_at": "2026-12-21T20:53:46Z"
+      "updated_at": "2026-12-22T05:55:20Z"
     },
     "hash-ribbons": {
       "value": -1,
-      "display": "投降中 (MA30/MA60: -1.6%)",
+      "display": "投降中 (MA30/MA60: -2.3%)",
       "triggered": false,
       "level": "投降",
-      "updated_at": "2026-12-21T20:53:47Z"
+      "updated_at": "2026-12-22T05:55:21Z"
     },
     "fear-greed-crypto": {
-      "value": 14,
-      "display": "14 (Extreme Fear)",
+      "value": 12,
+      "display": "12 (Extreme Fear)",
       "triggered": true,
       "level": "行动",
-      "updated_at": "2026-12-21T20:53:47Z"
+      "updated_at": "2026-12-22T05:55:21Z"
     },
     "funding-rate": {
       "value": 0,
-      "display": "当前 0.0598% (8h)，连续负 0 次",
+      "display": "当前 0.0364% (8h)，连续负 0 次",
       "triggered": false,
       "level": null,
-      "current_rate": 0.0598,
-      "updated_at": "2026-12-21T20:53:47Z"
+      "current_rate": 0.0364,
+      "updated_at": "2026-12-22T05:55:22Z"
     },
     "stablecoin-supply": {
-      "value": -7.3,
-      "display": "$279.1B, 90d -7.3%",
+      "value": -7.4,
+      "display": "$278.9B, 90d -7.4%",
       "triggered": false,
       "level": "收缩",
-      "updated_at": "2026-12-21T20:53:47Z"
+      "updated_at": "2026-12-22T05:55:23Z"
     },
     "crypto-vc-funding": {
       "value": null,
       "display": "获取失败",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-21T20:53:48Z"
+      "updated_at": "2026-12-22T05:55:23Z"
     },
     "vix-spike": {
-      "value": 17.4,
-      "display": "VIX 17.4",
+      "value": NaN,
+      "display": "VIX nan",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-21T20:53:49Z"
+      "updated_at": "2026-12-22T05:55:24Z"
     },
     "ma200-deviation": {
       "value": -0.1,
       "display": "偏离 -0.1%",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-21T20:53:49Z"
+      "updated_at": "2026-12-22T05:55:24Z"
     },
     "double-drop-spy-gld": {
-      "value": "0.69,-5.31",
-      "display": "SPY 0.69%, GLD -5.31%",
+      "value": "4.32,-2.03",
+      "display": "SPY 4.32%, GLD -2.03%",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-21T20:53:49Z"
+      "updated_at": "2026-12-22T05:55:24Z"
     },
     "double-drop-spy-tlt": {
-      "value": "0.69,-0.50",
-      "display": "SPY 0.69%, TLT -0.50%",
+      "value": "4.32,-1.53",
+      "display": "SPY 4.32%, TLT -1.53%",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-21T20:53:49Z"
+      "updated_at": "2026-12-22T05:55:24Z"
     },
     "schd-qqq-ratio": {
-      "value": 114.67,
-      "display": "比率 114.67 (↓ QQQ 走强 (risk-on))",
-      "triggered": false,
-      "level": null,
-      "updated_at": "2026-12-21T20:53:49Z"
+      "value": 114.52,
+      "display": "比率 114.52 (↓ QQQ 走强 (risk-on))",
+      "triggered": true,
+      "level": "抄底",
+      "updated_at": "2026-12-22T05:55:24Z"
     },
     "miner-shutdown-price": {
       "value": null,
