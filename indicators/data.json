@@ -1,105 +1,105 @@
 {
-  "updated_at": "2026-12-23T05:14:11Z",
+  "updated_at": "2026-12-23T18:47:22Z",
   "indicators": {
     "ahr999": {
       "value": 0.17,
       "display": "0.17 (低于阈值)",
       "triggered": true,
       "level": "行动",
-      "btc_price": 47115.09,
-      "updated_at": "2026-12-23T05:14:04Z"
+      "btc_price": 46908.34,
+      "updated_at": "2026-12-23T18:47:16Z"
     },
     "nupl": {
       "value": -0.145,
       "display": "NUPL -0.145",
       "triggered": true,
       "level": "行动",
-      "updated_at": "2026-12-23T05:14:05Z"
+      "updated_at": "2026-12-23T18:47:17Z"
     },
     "mvrv-zscore": {
       "value": -0.21,
       "display": "Z-Score -0.21",
       "triggered": true,
       "level": "行动",
-      "updated_at": "2026-12-23T05:14:06Z"
+      "updated_at": "2026-12-23T18:47:18Z"
     },
     "puell-multiple": {
       "value": 0.6,
       "display": "Puell 0.60",
       "triggered": false,
       "level": "关注",
-      "updated_at": "2026-12-23T05:14:07Z"
+      "updated_at": "2026-12-23T18:47:18Z"
     },
     "hash-ribbons": {
       "value": -1,
       "display": "投降中 (MA30/MA60: -2.6%)",
       "triggered": false,
       "level": "投降",
-      "updated_at": "2026-12-23T05:14:08Z"
+      "updated_at": "2026-12-23T18:47:19Z"
     },
     "fear-greed-crypto": {
       "value": 10,
       "display": "10 (Extreme Fear)",
       "triggered": true,
       "level": "行动",
-      "updated_at": "2026-12-23T05:14:08Z"
+      "updated_at": "2026-12-23T18:47:19Z"
     },
     "funding-rate": {
       "value": 0,
-      "display": "当前 0.0656% (8h)，连续负 0 次",
+      "display": "当前 0.0479% (8h)，连续负 0 次",
       "triggered": false,
       "level": null,
-      "current_rate": 0.0656,
-      "updated_at": "2026-12-23T05:14:09Z"
+      "current_rate": 0.0479,
+      "updated_at": "2026-12-23T18:47:20Z"
     },
     "stablecoin-supply": {
       "value": -7.5,
       "display": "$278.5B, 90d -7.5%",
       "triggered": false,
       "level": "收缩",
-      "updated_at": "2026-12-23T05:14:09Z"
+      "updated_at": "2026-12-23T18:47:20Z"
     },
     "crypto-vc-funding": {
       "value": null,
       "display": "获取失败",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-23T05:14:10Z"
+      "updated_at": "2026-12-23T18:47:21Z"
     },
     "vix-spike": {
-      "value": 17.4,
-      "display": "VIX 17.4",
+      "value": NaN,
+      "display": "VIX nan",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-23T05:14:11Z"
+      "updated_at": "2026-12-23T18:47:22Z"
     },
     "ma200-deviation": {
-      "value": NaN,
-      "display": "偏离 +nan%",
+      "value": 0.1,
+      "display": "偏离 +0.1%",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-23T05:14:11Z"
+      "updated_at": "2026-12-23T18:47:22Z"
     },
     "double-drop-spy-gld": {
       "value": "nan,nan",
       "display": "SPY nan%, GLD nan%",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-23T05:14:11Z"
+      "updated_at": "2026-12-23T18:47:22Z"
     },
     "double-drop-spy-tlt": {
       "value": "nan,nan",
       "display": "SPY nan%, TLT nan%",
       "triggered": false,
       "level": null,
-      "updated_at": "2026-12-23T05:14:11Z"
+      "updated_at": "2026-12-23T18:47:22Z"
     },
     "schd-qqq-ratio": {
       "value": 112.49,
       "display": "比率 112.49 (↓ QQQ 走强 (risk-on))",
       "triggered": true,
       "level": "抄底",
-      "updated_at": "2026-12-23T05:14:11Z"
+      "updated_at": "2026-12-23T18:47:22Z"
     },
     "miner-shutdown-price": {
       "value": null,
